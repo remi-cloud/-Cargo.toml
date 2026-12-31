@@ -1,2 +1,9 @@
 # Google App Engine generated folder
 appengine-generated/
+
+# Prevent committing secrets and local databases
+.env
+*.key
+master.key
+*.pem
+*.db
